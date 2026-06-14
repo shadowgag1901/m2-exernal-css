@@ -1,0 +1,54 @@
+/* ============================================
+   STYLE.CSS — External CSS Demonstration
+   Linked from index.html via <link> tag
+   ============================================ */
+
+/* --- 1. BODY: Overall page styling --- */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;  /* Font family with fallbacks */
+  background-color: #f0f4f8;                    /* Light gray-blue background */
+  color: #333;                                  /* Dark gray text */
+  margin: 40px;                                 /* Space around the page edge */
+}
+
+/* --- 2. HEADINGS --- */
+h1 {
+  color: #2c3e50;           /* Dark navy */
+  border-bottom: 3px solid #3498db;  /* Blue underline */
+  padding-bottom: 8px;      /* Gap between text and border */
+}
+
+/* --- 3. A CLASS: Reusable style for any element --- */
+.highlight-box {
+  background-color: #fff;         /* White card */
+  border: 2px solid #3498db;      /* Blue border */
+  border-radius: 8px;             /* Rounded corners */
+  padding: 20px;                  /* Inner spacing */
+  margin: 20px 0;                 /* Outer spacing (top/bottom, left/right) */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);  /* Soft shadow */
+}
+
+/* --- 4. LINKS --- */
+a {
+  color: #e74c3c;          /* Red link */
+  text-decoration: none;   /* Remove underline */
+}
+a:hover {
+  color: #c0392b;          /* Darker red on hover */
+  text-decoration: underline;
+}
+
+/* --- 5. BUTTON --- */
+.btn {
+  display: inline-block;        /* Respect width/height while inline */
+  padding: 10px 24px;           /* Button padding */
+  background-color: #3498db;    /* Blue background */
+  color: white;                 /* White text */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;              /* Hand cursor on hover */
+  font-size: 16px;
+}
+.btn:hover {
+  background-color: #2980b9;    /* Darker blue on hover */
+}
